@@ -225,10 +225,10 @@ http://177.53.153.21:8000/play/a0el/index.m3u8
 http://138.59.177.78:9999/play/a0g1/index.m3u8
 
 #EXTINF:-1 tvg-id="Eventos D" tvg-logo="https://i.postimg.cc/zfz3XzdG/eventos.png" group-title="Deportes",Eventos D
-https://yxdlc29tzq.fubo18.com/espnpremium/mono.m3u8?token=306abc6eecee45c7d5fb1226021954036eed42aa-9f-1795998127-1795980127
+https://93.domhsd.com/tntar/mono.m3u8?token=839391028d63f44b369f76cbd513c038ede31917-d0-1796010338-1795992338
 
 #EXTINF:-1 tvg-id="Eventos E" tvg-logo="https://i.postimg.cc/zfz3XzdG/eventos.png" group-title="Deportes",Eventos E
-https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=d4e57322eb00955085b400f4636d90d2575e887d-c8-1795998156-1795980156
+https://65.envivosenhd.beer/tntar/mono.m3u8?token=3d5a4ab41a24e235705d8b364e118e22ebbd3d6c-b7-1796010460-1795992460
 
 #EXTINF:-1 tvg-id="Radio M2O" tvg-logo="https://i.ibb.co/yYTGCT7/radio-m2o.png" group-title="Musica",Radio M2O
 https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net:443/live/S62628868/uhdWBlkC1AoO/chunklist_b2428000.m3u8
