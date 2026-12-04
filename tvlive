@@ -1,12 +1,12 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="Telefe A" tvg-logo="https://i.postimg.cc/SxCcws3p/telefe.png" group-title="Noticias",Telefe A
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+http://181.232.188.21:8282/play/384/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe B" tvg-logo="https://i.postimg.cc/SxCcws3p/telefe.png" group-title="Noticias",Telefe B
-http://177.53.153.207:8000/play/a00o/index.m3u8
+http://45.188.229.33:8000/play/a1dm/index.m3u8
 
 #EXTINF:-1 tvg-id="Telefe C" tvg-logo="https://i.postimg.cc/SxCcws3p/telefe.png" group-title="Noticias",Telefe C
-http://181.232.188.21:8282/play/384/index.m3u8
+http://138.121.114.91:8001/play/a08a/index.m3u8
 
 #EXTINF:-1 tvg-id="America A" tvg-logo="https://i.postimg.cc/XvgdYPnH/america-tv.png" group-title="Noticias",America A
 https://dai.google.com/linear/hls/event/OY2i_lL4SMyXE5Zaj4ULEg/master.m3u8
@@ -21,7 +21,7 @@ http://181.115.239.66:8000/play/a00i/index.m3u8
 http://181.115.239.66:8000/play/a00k/index.m3u8
 
 #EXTINF:-1 tvg-id="El Nueve B" tvg-logo="https://i.postimg.cc/Tw7brWLn/canal-9.png" group-title="Noticias",El Nueve B
-http://177.53.153.207:8000/play/a00e/index.m3u8
+http://45.188.229.33:8000/play/a1aw/index.m3u8
 
 #EXTINF:-1 tvg-id="El Nueve C" tvg-logo="https://i.postimg.cc/Tw7brWLn/canal-9.png" group-title="Noticias",El Nueve C
 http://poseidon.neorpahe.top:8080/live/191784843815/b0d2950bb52d/9990.ts
@@ -30,7 +30,7 @@ http://poseidon.neorpahe.top:8080/live/191784843815/b0d2950bb52d/9990.ts
 http://190.7.19.197:9000/play/a05a/index.m3u8
 
 #EXTINF:-1 tvg-id="El Trece B" tvg-logo="https://i.postimg.cc/D0SX5yLH/canal-13.png" group-title="Noticias",El Trece B
-http://177.53.153.207:8000/play/a00p/index.m3u8
+http://45.188.229.33:8000/play/a1dk/index.m3u8
 
 #EXTINF:-1 tvg-id="El Trece C" tvg-logo="https://i.postimg.cc/D0SX5yLH/canal-13.png" group-title="Noticias",El Trece C
 http://poseidon.neorpahe.top:8080/live/191784843815/b0d2950bb52d/10077.ts
@@ -45,7 +45,7 @@ http://181.115.239.66:8000/play/a02r/index.m3u8
 http://45.70.221.206/CRONICA_OTT/playlist.m3u8
 
 #EXTINF:-1 tvg-id="C5N A" tvg-logo="https://i.postimg.cc/XYfysPBj/c5n.png" group-title="Noticias",C5N A
-http://45.134.141.161:2200/ARG/C5N/index.m3u8
+http://138.121.114.91:8001/play/a05v/index.m3u8
 
 #EXTINF:-1 tvg-id="C5N B" tvg-logo="https://i.postimg.cc/XYfysPBj/c5n.png" group-title="Noticias",C5N B
 http://poseidon.neorpahe.top:8080/live/191784843815/b0d2950bb52d/9989.ts
@@ -60,13 +60,13 @@ https://dai.google.com/linear/hls/event/5OEEtA9FR-yrvhNE5K8PQQ/master.m3u8
 http://45.188.229.33:8000/play/a1ax/index.m3u8
 
 #EXTINF:-1 tvg-id="A24" tvg-logo="https://i.postimg.cc/jq9Qz5yw/a24.png" group-title="Noticias",A24
-http://45.134.141.161:2200/ARG/A24/index.m3u8
+http://138.121.114.91:8001/play/a05u/index.m3u8
 
 #EXTINF:-1 tvg-id="Television Publica" tvg-logo="https://i.postimg.cc/qMCK3qkC/tv-publica.png" group-title="Noticias",Television Publica
 https://g1.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8
 
 #EXTINF:-1 tvg-id="CGTN" tvg-logo="https://i.postimg.cc/ZRM99t2c/cgtn.png" group-title="Noticias",CGTN
-http://190.108.93.180:8000/play/a00q/index.m3u8
+http://181.225.190.242:8000/play/a00u
 
 #EXTINF:-1 tvg-id="RT" tvg-logo="https://i.postimg.cc/CM9NtW5k/rt.png" group-title="Noticias",RT
 https://rt-esp.rttv.com/dvr/rtesp/playlist_1600Kb.m3u8
