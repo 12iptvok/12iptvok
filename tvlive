@@ -228,7 +228,7 @@ http://138.59.177.78:9999/play/a0g1/index.m3u8
 https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=d4836c0c90451b771b75f85a2cd41de3b4e3a138-8-1796609469-1796591469
 
 #EXTINF:-1 tvg-id="Eventos E" tvg-logo="https://i.postimg.cc/zfz3XzdG/eventos.png" group-title="Deportes",Eventos E
-https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=cc25f36153f6ab45d86f3bf8e683b97bcae0d331-4-1796609511-1796591511
+https://65.envivosenhd.beer/tntar/mono.m3u8?token=fbd17c7a721e96f1177b8dc5382536e18c72ccef-4f-1796610867-1796592867
 
 #EXTINF:-1 tvg-id="Radio M2O" tvg-logo="https://i.ibb.co/yYTGCT7/radio-m2o.png" group-title="Musica",Radio M2O
 https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net:443/live/S62628868/uhdWBlkC1AoO/chunklist_b2428000.m3u8
