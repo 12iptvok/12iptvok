@@ -183,7 +183,7 @@ http://190.131.243.54:9000/play/a0kb/index.m3u8
 http://190.7.19.197:9000/play/a037/index.m3u8
 
 #EXTINF:-1 tvg-id="TNT Sports Premium B" tvg-logo="https://i.postimg.cc/SNVhRwBK/tnt-sports-premium.png" group-title="Deportes",TNT Sports Premium B
-http://138.121.113.213:8001/play/a06z/index.m3u8
+http://178.83.141.235:8000/play/a03c
 
 #EXTINF:-1 tvg-id="ESPN Premium A" tvg-logo="https://i.postimg.cc/MG9tgJrh/espn-premium.png" group-title="Deportes",ESPN Premium A
 http://190.7.19.197:9000/play/a038/index.m3u8
@@ -225,10 +225,10 @@ http://177.53.153.21:8000/play/a0el/index.m3u8
 http://138.59.177.78:9999/play/a0g1/index.m3u8
 
 #EXTINF:-1 tvg-id="Eventos D" tvg-logo="https://i.postimg.cc/zfz3XzdG/eventos.png" group-title="Deportes",Eventos D
-https://93.domhsd.com/tyc/mono.m3u8?token=0f226be037f1697b8ca10cf742546513a8dd4a40-cb-1796268365-1796250365
+https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=d4836c0c90451b771b75f85a2cd41de3b4e3a138-8-1796609469-1796591469
 
 #EXTINF:-1 tvg-id="Eventos E" tvg-logo="https://i.postimg.cc/zfz3XzdG/eventos.png" group-title="Deportes",Eventos E
-https://c2f2zq.fubo18.com/tycsports/mono.m3u8?token=2defb282c83c059a84f91551eae3da2f444f0258-70-1796268432-1796250432
+https://65.envivosenhd.beer/espnpremium/mono.m3u8?token=cc25f36153f6ab45d86f3bf8e683b97bcae0d331-4-1796609511-1796591511
 
 #EXTINF:-1 tvg-id="Radio M2O" tvg-logo="https://i.ibb.co/yYTGCT7/radio-m2o.png" group-title="Musica",Radio M2O
 https://streamcdne2-4c4b867c89244861ac216426883d1ad0.msvdn.net:443/live/S62628868/uhdWBlkC1AoO/chunklist_b2428000.m3u8
